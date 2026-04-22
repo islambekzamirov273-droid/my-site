@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ky">
+<head>
+<meta charset="UTF-8">
+<title>Билдирүү №1 — Кооптуу</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap');
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Inter', Arial, sans-serif;
+    background: #fff5f5;
+    min-height: 100vh;
+    display: flex; align-items: center; justify-content: center;
+    padding: 30px;
+  }
+  .wrap {
+    width: 480px;
+    background: #fff;
+    border-radius: 28px;
+    overflow: hidden;
+    box-shadow: 0 10px 50px rgba(200,30,30,0.15);
+  }
+  .top-bar {
+    background: linear-gradient(135deg, #b71c1c, #e53935);
+    padding: 18px 26px;
+    display: flex; align-items: center; gap: 12px;
+    color: #fff;
+  }
+  .sender-avatar {
+    width: 44px; height: 44px; border-radius: 50%;
+    background: rgba(255,255,255,0.25);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 22px; flex-shrink: 0;
+  }
+  .sender-info { flex: 1; }
+  .sender-name { font-size: 15px; font-weight: 700; }
+  .sender-sub { font-size: 12px; opacity: 0.8; margin-top: 2px; }
+  .status-dot {
+    width: 10px; height: 10px; border-radius: 50%;
+    background: #4cff91;
+  }
+  .msg-body { padding: 30px 28px 24px; }
+  .msg-text {
+    font-size: 17px;
+    line-height: 1.75;
+    color: #1a1a1a;
+  }
+  .msg-text .highlight {
+    background: #ffe5e5;
+    color: #c62828;
+    font-weight: 700;
+    padding: 1px 6px;
+    border-radius: 5px;
+  }
+  .msg-text .urgent {
+    display: inline-block;
+    background: #e53935;
+    color: #fff;
+    font-weight: 900;
+    padding: 2px 10px;
+    border-radius: 6px;
+    font-size: 15px;
+  }
+  .time-row {
+    display: flex; justify-content: flex-end; align-items: center;
+    gap: 6px; margin-top: 18px;
+    font-size: 12px; color: #bbb;
+  }
+  .cta-btn {
+    display: block;
+    margin: 20px 0 0;
+    background: #e53935;
+    color: #fff;
+    text-align: center;
+    padding: 14px;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    text-decoration: none;
+    letter-spacing: 0.3px;
+  }
+  .footer-note {
+    background: #fff5f5;
+    border-top: 1px solid #fdd;
+    padding: 12px 28px;
+    font-size: 12px;
+    color: #e53935;
+    font-style: italic;
+    text-align: center;
+  }
+  @media print { body { background: white; } .wrap { box-shadow: none; border: 1px solid #ddd; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top-bar">
+    <div class="sender-avatar">🏆</div>
+    <div class="sender-info">
+      <div class="sender-name">Prize Center KG</div>
+      <div class="sender-sub">noreply@prize-center.info</div>
+    </div>
+    <div class="status-dot"></div>
+  </div>
+
+  <div class="msg-body">
+    <div class="msg-text">
+      Саламатсызбы!<br><br>
+      🎉 <span class="highlight">Куттуктайбыз!</span> Сиз айлык лотереябызда
+      <span class="highlight">iPhone 15 Pro Max</span> утуп алдыңыз!<br><br>
+      Сыйлыкты ырастоо үчүн — <span class="urgent">ДАРОО БАСЫҢЫЗ!</span><br><br>
+      ⏰ Акция аяктайт: <strong>24 саат 00 мүнөт</strong><br>
+      📦 Жеткирүү: бекер, үйүңүзгө<br>
+      🔒 Толук маалымат: жеке кабинетте<br><br>
+      <a href="./1_Кооптуу_Түшүндүрмө.html" class="cta-btn">🎁 Сыйлыкты алуу →</a>
+    </div>
+    <div class="time-row">14:32 ✓✓</div>
+  </div>
+
+  <div class="footer-note">
+    🎯 Окутуучуга: бул — жасалма фишингдик билдирүү, студенттерге талдоо үчүн
+  </div>
+</div>
+</body>
+</html>
